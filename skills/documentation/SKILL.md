@@ -1,5 +1,9 @@
 
-# Skill: Generate Documentation from Recent Code Changes
+---
+name: documentation
+
+description: Use when the user wants to generate documentation for recent code changes.
+---
 
 ## Purpose
 
